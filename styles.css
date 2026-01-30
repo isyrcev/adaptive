@@ -1,0 +1,92 @@
+*,
+*::after,
+*::before {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+	background-color: rgb(65, 65, 65);
+	width: 16px;
+}
+
+::-webkit-scrollbar-thumb {
+	background-color: rgb(156, 156, 156);
+	width: 16px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background-color: rgb(187, 187, 187);
+}
+
+html {
+	min-height: 100dvh;
+}
+
+body {
+	min-height: 100dvh;
+	background-color: rgb(63, 63, 255);
+	font-family: arial;
+}
+
+a {
+	display: block;
+}
+
+.wrapper {
+	min-height: 100dvh;
+	overflow-x: hidden;
+}
+
+.container {
+	min-height: 100dvh;
+	width: 1000px;
+	margin: 0 auto;
+}
+
+.block {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.card {
+	display: block;
+	min-height: 200px;
+	width: 50%;
+	background-color: skyblue;
+	border-radius: 12px;
+	border: 2px solid black;
+	padding: 10px;
+	word-break: break-word;
+}
+
+@media only screen and (width <=480px) {
+	.container {
+		width: 100%;
+	}
+
+	.card {
+		width: 100%;
+	}
+}
+
+@media only screen and (width <=768px) {
+	.container {
+		width: 100%;
+	}
+
+	.card {
+		width: 100%;
+	}
+}
+
+@media only screen and (width <=1024px) {
+	.container {
+		width: 100%;
+	}
+}
+
+@media only screen and (width <=1440px) {}
+
+@media only screen and (width >=1441px) {}
